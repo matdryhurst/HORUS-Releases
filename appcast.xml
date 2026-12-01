@@ -3,6 +3,22 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.78</title>
+            <pubDate>Tue, 01 Dec 2026 02:20:41 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.78</sparkle:version>
+            <sparkle:shortVersionString>0.12.78</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.78
+
+WATCHER now brings exhibitions, feeds and research papers into one workspace. Open Research papers to see recommendations for your projects. If your account has a linked Codex watcher, you can jump between its weekly briefs and save individual paper or code links to Gathered.
+
+The sidebar, headings and selection highlight now match Selector. The overview puts recent exhibitions beside their sources, and the brief reader adapts to narrow windows.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.78/Pool-macOS-arm64.zip" length="401774756" type="application/octet-stream" sparkle:edSignature="AOgoGucZO4R2E90XUW9aTk/q40K+X9Io3D7gAfVyuu3W0MPspCYiG/a2RaARFrVXjkfVPSThFSOBYlYaAQJDDg=="/>
+        </item>
+        <item>
             <title>0.12.77</title>
             <pubDate>Fri, 27 Nov 2026 12:26:53 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
