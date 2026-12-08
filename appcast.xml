@@ -3,6 +3,24 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.81</title>
+            <pubDate>Tue, 08 Dec 2026 18:07:01 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.81</sparkle:version>
+            <sparkle:shortVersionString>0.12.81</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.81
+
+Core members can select up to 500 images and choose **Privacy → Core only** to hide them from Studio and external collaborators.
+
+Choose **Remove Core only** to restore each image’s external sharing preference. Titles and captions stay intact. If any image cannot be changed, the whole selection keeps its existing settings.
+
+Previously downloaded copies may remain.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.81/Pool-macOS-arm64.zip" length="401988243" type="application/octet-stream" sparkle:edSignature="MP/gSnwVazprJgSYyiTigjGmKMO/mRamKMiFcRNbOmwry9s+oi8dBryor1gs1jbeM9g2LN0eoLNWLVdIrV3/Dw=="/>
+        </item>
+        <item>
             <title>0.12.80</title>
             <pubDate>Tue, 08 Dec 2026 16:56:08 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
