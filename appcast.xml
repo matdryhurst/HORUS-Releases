@@ -3,6 +3,22 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.80</title>
+            <pubDate>Tue, 08 Dec 2026 16:56:08 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.80</sparkle:version>
+            <sparkle:shortVersionString>0.12.80</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.80
+
+Core members can now open an image, tick **Core only** beside the existing privacy setting and save. This hides the image from Studio and external collaborators. Clearing the checkbox restores the previous external sharing setting. Copies people have already downloaded may remain.
+
+This update also includes review folders, the new grouped navigation and in-app Norma sign-in.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.80/Pool-macOS-arm64.zip" length="401986964" type="application/octet-stream" sparkle:edSignature="KZofCPFinTsODJ/9NOUIMH75t5wqbgo/6XMs2DWpEuXSP5urWv1sQI4n8L98vBTLxz1LfQ9/WPp3kmwMQ9q5Cg=="/>
+        </item>
+        <item>
             <title>0.12.78</title>
             <pubDate>Tue, 01 Dec 2026 02:20:41 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
