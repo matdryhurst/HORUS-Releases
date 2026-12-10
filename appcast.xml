@@ -3,6 +3,24 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.84</title>
+            <pubDate>Thu, 10 Dec 2026 21:02:00 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.84</sparkle:version>
+            <sparkle:shortVersionString>0.12.84</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.84
+
+Culture → Observations brings together patterns across your creative work. Browse Emerging, Recurring, Connections and Tensions. Open an observation to read the original remarks, try a suggested experiment, or confirm, edit or dismiss the interpretation.
+
+To get started, open Connect Codex & Claude Code in Culture and add or update the skill for your agent. In a new chat, ask “Use pool-distill to look for observations in my Pool Culture.”
+
+Observations are private to your account on this Mac. You can run comparisons on demand or schedule the request daily in your agent for daily, weekly and monthly comparisons. The update does not enable a schedule automatically.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.84/Pool-macOS-arm64.zip" length="402627980" type="application/octet-stream" sparkle:edSignature="q/kOCdfVj16HcW/Ck5Bv4Wmdv9UTW1jsnDCsfceTT0hO3et/CrUgJqPTE2YkpCEGQZNPHnnUC9peb7lF0Q1PBQ=="/>
+        </item>
+        <item>
             <title>0.12.83</title>
             <pubDate>Thu, 10 Dec 2026 14:53:49 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
