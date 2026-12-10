@@ -3,6 +3,22 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.82</title>
+            <pubDate>Thu, 10 Dec 2026 11:19:33 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.82</sparkle:version>
+            <sparkle:shortVersionString>0.12.82</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.82
+
+Dragging images into Pool is more reliable. An interrupted drag or a slow archive refresh can no longer block the next drop.
+
+Pool retries reading screenshots that are still being saved. A notice above the images tells you whether a file was saved, was already in the archive, or needs another try.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.82/Pool-macOS-arm64.zip" length="402503990" type="application/octet-stream" sparkle:edSignature="o/q9Vwl6yfCgo4XLmlwYDuozP1FDSd3MmD5hzFoHm3u+ifIoi9IWqXj25oJML82Qpu0lIK5pP0U1KsiCFJNHBQ=="/>
+        </item>
+        <item>
             <title>0.12.81</title>
             <pubDate>Tue, 08 Dec 2026 18:07:01 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
