@@ -3,6 +3,22 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.83</title>
+            <pubDate>Thu, 10 Dec 2026 14:53:49 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.83</sparkle:version>
+            <sparkle:shortVersionString>0.12.83</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.83
+
+In Images, Shift-click to select a range or use Select all (⌘A) across a folder or search. Choose Move to Trash or press Delete to confirm. You can restore images from Trash for 24 hours. Core members can also do this in CODEX.
+
+Kiln brings back the 450 × 990 mm sand print format. PNG exports include the physical print size.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.83/Pool-macOS-arm64.zip" length="402617084" type="application/octet-stream" sparkle:edSignature="+gKAbdHzPXMxebhc5pO2sH2uDgpsYM8wD5df0US8BUqssEhrzIQKFo3sLYVNRdWW8yhPEFcw7VlNaUUvh+NwBA=="/>
+        </item>
+        <item>
             <title>0.12.82</title>
             <pubDate>Thu, 10 Dec 2026 11:19:33 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
