@@ -3,6 +3,20 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.85</title>
+            <pubDate>Tue, 29 Dec 2026 15:41:08 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.85</sparkle:version>
+            <sparkle:shortVersionString>0.12.85</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.85
+
+Pool now stops loading extra pages of images when you switch to another area or hide the window. This reduces CPU and memory use, especially with large archives. Image browsing resumes when you return and scroll near the end of the grid.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.85/Pool-macOS-arm64.zip" length="391983100" type="application/octet-stream" sparkle:edSignature="DeHK9sJ4BG+KOVDXsI6Y3CoLudpS2z0KChE0wZ1R8WsgRz0TqkYD7/ZPCDXQL5e2ZVU/v4yylIcgqzGFGMJ9DQ=="/>
+        </item>
+        <item>
             <title>0.12.84</title>
             <pubDate>Thu, 10 Dec 2026 21:02:00 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
