@@ -3,6 +3,22 @@
     <channel>
         <title>p∞l</title>
         <item>
+            <title>0.12.86</title>
+            <pubDate>Tue, 29 Dec 2026 17:36:49 +0000</pubDate>
+            <link>https://github.com/HerndonDryhurstStudio/Pool</link>
+            <sparkle:version>0.12.86</sparkle:version>
+            <sparkle:shortVersionString>0.12.86</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pool 0.12.86
+
+Documents now includes Books for accounts with Books access. Work on interviews and chapters, attach references, and review related passages as you write. You decide which excerpts to save as citations.
+
+Book membership and access stay unchanged. The update includes the Books tools and leaves private manuscripts and source libraries on their existing accounts.
+]]></description>
+            <enclosure url="https://github.com/matdryhurst/HORUS-Releases/releases/download/v0.12.86/Pool-macOS-arm64.zip" length="392007755" type="application/octet-stream" sparkle:edSignature="l7/TkK22xVntMUps2upUCjJLLEQHXOgBx3XDEGzKauvnBPB//oWE/SphLw63r7hoXKB4W/SxpoqtThe5a4wbDQ=="/>
+        </item>
+        <item>
             <title>0.12.85</title>
             <pubDate>Tue, 29 Dec 2026 15:41:08 +0000</pubDate>
             <link>https://github.com/HerndonDryhurstStudio/Pool</link>
